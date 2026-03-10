@@ -1,5 +1,5 @@
 {
-  "name": "btp-sap-odata-to-mcp-server",
+  "name": "@iflow-mcp/raistlin82-btp-sap-odata-to-mcp-server",
   "version": "1.0.1",
   "description": "Enterprise SAP OData to MCP Server with AI capabilities and Cloud Foundry integration",
   "//": "NOTE: @sap/xsenv@5.6.1 warning from @sap-cloud-sdk/connectivity is non-critical - Node.js 24 works fine with backward compatibility",
@@ -30,7 +30,7 @@
   "author": "Gabriele Rendina",
   "main": "dist/index.js",
   "bin": {
-    "btp-sap-odata-to-mcp-server": "dist/mcp-server.js"
+    "iflow-mcp-raistlin82-btp-sap-odata-to-mcp-server": "dist/mcp-server.js"
   },
   "files": [
     "dist/**/*",
