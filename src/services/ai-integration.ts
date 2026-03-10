@@ -21,10 +21,17 @@ export class AIIntegrationService {
   constructor() {
     this.logger = winston.createLogger({
       level: process.env.LOG_LEVEL || 'info',
-      format: winston.format.json(),
+      format: winston.format.combine(
+        winston.format.timestamp(),
+        winston.format.json()
+      ),
+      defaultMeta: {
+        component: 'AIIntegrationService',
+        service: 'btp-sap-odata-to-mcp-server',
+      },
       transports: [
         new winston.transports.Console({
-          format: winston.format.simple(),
+          stderrLevels: ['error', 'warn', 'info', 'debug'],
         }),
       ],
     });
